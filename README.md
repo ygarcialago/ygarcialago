@@ -1,4 +1,4 @@
-# Hi! I'm Yoel García  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=2000&color=FF0000CF&background=FFFFFF00&vCenter=true&width=435&lines=Hi!+I'm+Yoel+%3A%29)](https://git.io/typing-svg)
 ## About me  
 I'm a young student with passion in the areas of BackEnd Development, Videogames Development and Cybersecurity.   
 
